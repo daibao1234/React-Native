@@ -90,9 +90,7 @@ const CategoryBar = ({ selectedCategory, onSelectCategory }) => (
 
 **Hình ảnh giao diện:**
 
-![CategoryBar](images/category.png)
-
-
+![Loc Di San](./images/Loc%20Di%20San.png)
 
 Component AddHeritageScreen
 
@@ -131,7 +129,7 @@ Component AddHeritageScreen
 
 **Hình ảnh giao diện:**
 
-![AddHeritage](images/add.png)
+![ADD](./images/ADD.png)
 
 Component SavedScreen
 
@@ -175,7 +173,7 @@ const SavedScreen = ({
 
 **Hình ảnh giao diện:**
 
-![SavedScreen](images/saved.png)
+![Save](./images/Save.png)
 
 Component DetailModal
 
@@ -214,9 +212,7 @@ Component DetailModal
 
 **Hình ảnh giao diện:**
 
-![DetailModal](images/detail.png)
-
-
+![ThongTin](./images/ThongTin.png)
 
 ## 4. Công nghệ sử dụng
 
@@ -235,5 +231,4 @@ Component DetailModal
 - Xem thông tin chi tiết.
 - Thêm di sản mới.
 - Lưu và xóa di sản yêu thích.
-- Giao diện thích ứng với kích thước màn hình.
 
