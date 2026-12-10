@@ -3,7 +3,7 @@
 ## 1. Link ứng dụng Expo
 
 - Tên ứng dụng: MyApp_V2
-- Link Expo: [Dán link Expo tại đây]
+- Link Expo: https://snack.expo.dev/@dai2121/myapp_v2
 
 ## 2. Giới thiệu
 
