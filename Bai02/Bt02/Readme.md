@@ -14,7 +14,6 @@
 Trang chủ hiển thị lời chào, thông tin sinh viên, các thẻ thống kê và danh sách môn học đang tham gia.
 
 
-
 ## 4. Component Header
 
 Component Header chịu trách nhiệm hiển thị lời chào và thông tin cơ bản của sinh viên như họ tên, mã số sinh viên, lớp và ngành học.
@@ -32,6 +31,8 @@ function Header({ student }) {
     );
 }
 ```
+
+![Giao diện header](images/Home.png)
 
 ## 5. Component StatCard
 
@@ -68,9 +69,6 @@ function CourseCard({ course, isSelected, onSelectCourse }) {
 }
 ```
 
-[CHÈN ẢNH 2: 
-
-[CHÈN ẢNH 3: 
 
 ## 7. Component BottomMenu
 
@@ -100,20 +98,24 @@ function BottomMenu({ activeTab, onChangeTab }) {
 }
 ```
 
+
+
 ## 8. Các giao diện chức năng
 
 ### 8.1. Giao diện Môn học
 
 Hiển thị danh sách các môn học cùng thông tin giảng viên, lịch học và tiến độ hoàn thành.
 
+![Thông tin môn học](images/Thongtinmon.png)
+
 ### 8.2. Giao diện Lịch học
 
 Hiển thị thông tin lịch học của các môn, giúp sinh viên theo dõi thời gian học tập.
 
-[CHÈN ẢNH 4:
+![Thông tin lịch học](images/thongtinlichhoc.png)
 
 ### 8.3. Giao diện Cá nhân
 
 Hiển thị thông tin cá nhân của sinh viên như họ tên, mã số sinh viên, lớp và ngành học.
 
-[CHÈN ẢNH 5: 
+
