@@ -98,7 +98,7 @@ function BottomMenu({ activeTab, onChangeTab }) {
 }
 ```
 
-
+![Giao diện danh mục](images/danhmuc.png)
 
 ## 8. Các giao diện chức năng
 
@@ -118,4 +118,4 @@ Hiển thị thông tin lịch học của các môn, giúp sinh viên theo dõi
 
 Hiển thị thông tin cá nhân của sinh viên như họ tên, mã số sinh viên, lớp và ngành học.
 
-
+![Thông tin cá nhân](images/thongtincanhan.png)
