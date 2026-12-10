@@ -13,7 +13,7 @@
 
 ## 3. Các component và code giao diện
 
-### 3.1. Component Header
+Component Header
 
 **Chức năng:** Hiển thị tên ứng dụng, tổng số di sản và thanh tìm kiếm.
 
@@ -51,7 +51,7 @@ const Header = ({ searchQuery, onChangeSearch, totalCount }) => (
 
 ![Header](images/header.png)
 
-### 3.2. Component CategoryBar
+Component CategoryBar
 
 **Chức năng:** Hiển thị danh mục và cho phép người dùng lựa chọn để lọc di sản.
 
@@ -94,7 +94,7 @@ const CategoryBar = ({ selectedCategory, onSelectCategory }) => (
 
 
 
-### 3.4. Component AddHeritageScreen
+Component AddHeritageScreen
 
 **Chức năng:** Cung cấp biểu mẫu nhập thông tin và thêm di sản mới.
 
@@ -133,7 +133,7 @@ const CategoryBar = ({ selectedCategory, onSelectCategory }) => (
 
 ![AddHeritage](images/add.png)
 
-### 3.5. Component SavedScreen
+Component SavedScreen
 
 **Chức năng:** Hiển thị danh sách di sản mà người dùng đã lưu.
 
@@ -177,7 +177,7 @@ const SavedScreen = ({
 
 ![SavedScreen](images/saved.png)
 
-### 3.6. Component DetailModal
+Component DetailModal
 
 **Chức năng:** Hiển thị thông tin chi tiết của di sản khi người dùng lựa chọn.
 
