@@ -49,7 +49,7 @@ const Header = ({ searchQuery, onChangeSearch, totalCount }) => (
 
 **Hình ảnh giao diện:**
 
-![Header](images/header.png)
+![Header](./images/Header.png)
 
 Component CategoryBar
 
