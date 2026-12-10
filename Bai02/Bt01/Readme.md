@@ -92,43 +92,7 @@ const CategoryBar = ({ selectedCategory, onSelectCategory }) => (
 
 ![CategoryBar](images/category.png)
 
-### 3.3. Component HeritageCard
 
-**Chức năng:** Hiển thị thông tin di sản gồm hình ảnh, tên, quốc gia, năm công nhận và mô tả.
-
-**Code:**
-
-```jsx
-<TouchableOpacity
-  style={[styles.glassCard, isWide && styles.cardGridItem]}
-  onPress={() => onOpen(item)}
-  activeOpacity={0.88}
->
-  <View style={styles.imageFrame}>
-    <Image
-      source={{ uri: imgUri }}
-      style={styles.cardImage}
-      resizeMode="cover"
-    />
-  </View>
-
-  <View style={styles.cardBody}>
-    <Text style={styles.cardMeta}>
-      {item.category} · UNESCO {item.year || 'N/A'}
-    </Text>
-    <Text style={styles.cardTitle}>
-      {item.name}
-    </Text>
-    <Text style={styles.cardCountry}>
-      Quốc gia: {item.country}
-    </Text>
-  </View>
-</TouchableOpacity>
-```
-
-**Hình ảnh giao diện:**
-
-![HeritageCard](images/heritage-card.png)
 
 ### 3.4. Component AddHeritageScreen
 
@@ -252,49 +216,7 @@ const SavedScreen = ({
 
 ![DetailModal](images/detail.png)
 
-### 3.7. Component BottomNav
 
-**Chức năng:** Thanh điều hướng giữa ba màn hình Khám phá, Thêm mới và Đã lưu.
-
-**Code:**
-
-```jsx
-const BottomNav = ({ activeTab, onChangeTab, savedCount }) => (
-  <View style={styles.bottomNav}>
-    <View style={styles.navInner}>
-      <TouchableOpacity
-        style={[
-          styles.navItem,
-          activeTab === 'explore' && styles.navItemActive
-        ]}
-        onPress={() => onChangeTab('explore')}
-      >
-        <Text style={styles.navText}>Khám phá</Text>
-      </TouchableOpacity>
-
-      <TouchableOpacity
-        style={styles.navItem}
-        onPress={() => onChangeTab('add')}
-      >
-        <Text style={styles.navText}>Thêm mới</Text>
-      </TouchableOpacity>
-
-      <TouchableOpacity
-        style={styles.navItem}
-        onPress={() => onChangeTab('saved')}
-      >
-        <Text style={styles.navText}>
-          Đã lưu ({savedCount})
-        </Text>
-      </TouchableOpacity>
-    </View>
-  </View>
-);
-```
-
-**Hình ảnh giao diện:**
-
-![BottomNav](images/bottom-nav.png)
 
 ## 4. Công nghệ sử dụng
 
