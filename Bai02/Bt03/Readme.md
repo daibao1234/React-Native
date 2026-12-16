@@ -97,19 +97,19 @@ Nhờ sử dụng `ProductCard`, mỗi sản phẩm được hiển thị theo c
 
 ### 7.2. Danh sách sản phẩm linh kiện PC
 
-<!-- Chèn ảnh danh sách sản phẩm tại đây: images/products.png -->
+![Danh sách sản phẩm](images/DanhsachSp.png)
 
 ### 7.3. Các danh mục sản phẩm
 
-<!-- Chèn ảnh danh mục sản phẩm tại đây: images/categories.png -->
+![Danh mục sản phẩm](images/DanhmucSp.png)
 
 ### 7.4. Lọc sản phẩm theo danh mục
 
-<!-- Chèn ảnh kết quả lọc sản phẩm tại đây: images/filter.png -->
+![Lọc sản phẩm](images/LocSanpham.png)
 
 ### 7.5. Thêm sản phẩm vào giỏ hàng
 
-<!-- Chèn ảnh giỏ hàng sau khi thêm sản phẩm tại đây: images/cart.png -->
+![Giỏ hàng](images/ThemGioHang.png)
 
 ## 8. Kết quả đạt được
 
@@ -126,4 +126,4 @@ Qua bài tập, hiểu rõ hơn cách tổ chức component, truyền dữ liệ
 
 ## 9. Liên kết ứng dụng
 
-- **Expo Snack:** <!-- Dán link Expo Snack của ứng dụng tại đây -->
+- **Expo Snack:** https://snack.expo.dev/@dai2121/productapp
