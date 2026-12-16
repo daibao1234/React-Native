@@ -91,9 +91,9 @@ Nhờ sử dụng `ProductCard`, mỗi sản phẩm được hiển thị theo c
 
 ## 7. Hình ảnh giao diện ứng dụng
 
-### 7.1. Giao diện chính GEAR STORE
+### 7.1. Giao diện chính
 
-<!-- Chèn ảnh giao diện chính tại đây: images/home.png -->
+![Giao diện chính](images/Giaodien.png)
 
 ### 7.2. Danh sách sản phẩm linh kiện PC
 
