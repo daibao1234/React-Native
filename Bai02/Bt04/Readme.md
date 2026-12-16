@@ -116,5 +116,3 @@ Từ danh sách bấm vào một sách để sang màn hình chi tiết, bấm *
 ```
 
 ![Navigation](images/Navigation.png)
-## 5. Link GitHub
-`React-Native / Bai02 / Bt04` → https://github.com/TAI_KHOAN/React-Native/tree/main/Bai02/Bt04
