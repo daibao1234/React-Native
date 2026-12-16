@@ -9,7 +9,7 @@
 
 ## 1. Link ứng dụng trên Expo
 
-🔗 **Link:** https://snack.expo.dev/@dai2121/b2be45
+🔗 **Link:** https://snack.expo.dev/@dai2121/multiscreenapp
 
 Ứng dụng được viết và chạy trên **Expo Snack** (SDK 54), thư viện sử dụng:
 ```json
@@ -24,9 +24,7 @@
 }
 ```
 
-**[CHÈN ẢNH 1: trang Snack đang chạy ứng dụng, thấy rõ thanh địa chỉ snack.expo.dev/@dai2121/b2be45]**
 
-<!-- ![Expo Snack](images/01-expo-snack.png) -->
 
 ---
 
@@ -58,9 +56,7 @@ const openDetail = (item) =>
 ```
 Giao diện: banner xanh bo góc, 3 ô thống kê, lưới danh mục, dải "Sách nổi bật".
 
-**[CHÈN ẢNH 2: màn hình Trang chủ]**
-
-<!-- ![HomeScreen](images/02-home.png) -->
+![HomeScreen](images/Home.png)
 
 ### 3.2. ListScreen
 ```jsx
@@ -81,9 +77,7 @@ const data = BOOKS.filter(
 ```
 Giao diện: ô tìm kiếm, nút lọc chủ đề, thẻ sách có ảnh bìa và đánh giá; bấm vào một sách để xem chi tiết.
 
-**[CHÈN ẢNH 3: màn hình Danh sách]**
-
-<!-- ![ListScreen](images/03-list.png) -->
+![ListScreen](images/List.png)
 
 ### 3.3. DetailScreen (có nút quay lại)
 ```jsx
@@ -94,11 +88,8 @@ const { item } = route.params;
 ```
 Giao diện: ảnh bìa lớn, 3 ô thông tin (đánh giá, số trang, chủ đề), phần giới thiệu, nút **Quay lại**.
 
-**[CHÈN ẢNH 4: màn hình Chi tiết, thấy rõ nút Quay lại]**
+![DetailScreen](images/Detail.png)
 
-<!-- ![DetailScreen](images/04-detail.png) -->
-
----
 
 ## 4. Navigation
 
@@ -124,11 +115,6 @@ Từ danh sách bấm vào một sách để sang màn hình chi tiết, bấm *
 </Tab.Navigator>
 ```
 
-**[CHÈN ẢNH 5: thanh Tab ở đáy màn hình, thấy rõ 3 mục Trang chủ – Danh sách – Cá nhân]**
-
-<!-- ![Tab Navigation](images/05-tab.png) -->
-
----
-
+![Navigation](images/Navigation.png)
 ## 5. Link GitHub
 `React-Native / Bai02 / Bt04` → https://github.com/TAI_KHOAN/React-Native/tree/main/Bai02/Bt04
