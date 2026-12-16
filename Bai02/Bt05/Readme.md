@@ -132,33 +132,24 @@ const progress = Math.round((done / total) * 100);
 
 ### Hình 1. Giao diện chính
 
-Ảnh chụp toàn bộ màn hình ứng dụng, bao gồm lời chào, thẻ mục tiêu và thông tin tiến độ ban đầu.
-
-![Giao diện chính](images/giao-dien-chinh.png)
+![Trang chủ](images/trangchu.png)
 
 ### Hình 2. Component ProgressCard
 
-Ảnh chụp thẻ mục tiêu với phần trăm hoàn thành và thanh tiến trình sau khi thực hiện một số bước học tập.
+![Thanh tiến độ](images/progresscard.png)
 
-![ProgressCard](images/progress-card.png)
 
 ### Hình 3. Lộ trình học tập
 
-Ảnh chụp danh sách 5 bước học tập, thể hiện trạng thái đã hoàn thành, đang thực hiện và chưa thực hiện.
-
-![Lộ trình học tập](images/lo-trinh-hoc-tap.png)
+![Lộ trình học tập](images/Lotrinhhoctap.png)
 
 ### Hình 4. Component ActionButton
 
-Ảnh chụp nút bắt đầu hoặc tiếp tục mục tiêu, thể hiện giao diện tương tác trong quá trình thực hiện.
-
-![ActionButton](images/action-button.png)
+![Nút hành động](images/Actionbutton.png)
 
 ### Hình 5. Component AnimatedMessage
 
-Ảnh chụp giao diện khi hoàn thành toàn bộ mục tiêu, tiến độ đạt 100% và thông báo chúc mừng xuất hiện.
-
-![AnimatedMessage](images/animated-message.png)
+![Thông báo hoàn thành](images/AnimatedMessage.png)
 
 ## 7. Kết luận
 
@@ -168,5 +159,4 @@ xây dựng thành công giao diện ứng dụng React Native có sử dụng h
 
 ## 8. Liên kết ứng dụng
 
-- **Expo Snack:** Dán đường dẫn Snack của ứng dụng tại đây.
-- **GitHub:** Dán đường dẫn repository bài tập tại đây.
+- **Expo Snack:https://snack.expo.dev/@dai2121/animateapp
