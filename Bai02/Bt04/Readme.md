@@ -9,7 +9,7 @@
 
 ## 1. Link ứng dụng trên Expo
 
-🔗 **Link:** https://snack.expo.dev/@dai2121/multiscreenapp
+🔗 **Link:** https://snack.expo.dev/@dai2121/multiscreen_app
 
 Ứng dụng được viết và chạy trên **Expo Snack** (SDK 54), thư viện sử dụng:
 ```json
