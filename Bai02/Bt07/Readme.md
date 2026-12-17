@@ -83,29 +83,23 @@ Hiển thị thương hiệu BookingApp, banner giới thiệu và danh sách c�
 
 Hiển thị hình ảnh dịch vụ, danh mục, đánh giá, giá tiền, thời lượng và mô tả chi tiết.
 
-![Chi tiết dịch vụ](images/service-detail.png)
+![Chi tiết dịch vụ](images/Detail.png)
 
 ### 5.3. Màn hình đặt lịch (BookingScreen)
 
 Hiển thị chức năng chọn ngày, lựa chọn khung giờ và biểu mẫu nhập thông tin khách hàng.
 
-![Màn hình đặt lịch](images/booking.png)
+![Màn hình đặt lịch](images/Booking.png)
 
-### 5.4. Màn hình tóm tắt đặt lịch (BookingSummary)
-
-Hiển thị thông tin dịch vụ, ngày đặt, giờ đặt và tổng chi phí trước khi xác nhận.
-
-![Tóm tắt đặt lịch](images/booking-summary.png)
-
-### 5.5. Màn hình xác nhận (ConfirmationScreen)
+### 5.4. Màn hình xác nhận (ConfirmationScreen)
 
 Hiển thị thông báo đặt lịch thành công cùng thông tin khách hàng và chi tiết lịch hẹn.
 
-![Xác nhận đặt lịch](images/confirmation.png)
+![Xác nhận đặt lịch](images/Confirmation.png)
 
 ## 6. Liên kết ứng dụng
 
-- **Expo Snack:** Dán đường dẫn ứng dụng BookingApp tại đây.
+- **Expo Snack:** https://snack.expo.dev/@dai2121/bookingapp
 
 ## 7. Kết luận
 
