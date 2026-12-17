@@ -67,7 +67,7 @@ ScheduleApp là ứng dụng quản lý thời khóa biểu cá nhân được x
 
 **Tên ứng dụng:** ScheduleApp
 
-**Link Expo Snack:** Dán link Expo Snack của ứng dụng tại đây.
+**Link Expo Snack:** https://snack.expo.dev/@dai2121/scheduleapp
 
 ## 7. Kết luận
 
