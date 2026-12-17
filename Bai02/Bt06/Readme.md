@@ -38,30 +38,22 @@ ScheduleApp là ứng dụng quản lý thời khóa biểu cá nhân được x
 
 ## 5. Hình ảnh giao diện ứng dụng
 
-### Ảnh 1: Giao diện tổng quan
+Giao diện tổng quan
 
-<!-- Chèn ảnh 01: Toàn bộ giao diện ScheduleApp khi mở ứng dụng -->
-![Giao diện tổng quan](./images/tong-quan.png)
+![Trang chủ](./images/trangchu_screenshot.png)
 
-### Ảnh 2: Thanh chọn 7 ngày trong tuần
+Thanh chọn 7 ngày trong tuần
 
-<!-- Chèn ảnh 02: Khu vực hiển thị 7 ngày từ thứ Hai đến Chủ Nhật -->
-![Thanh chọn ngày](./images/chon-ngay.png)
+![Chọn ngày](./images/chonngay_screenshot.png)
 
-### Ảnh 3: Danh sách lịch học
 
-<!-- Chèn ảnh 03: Chọn thứ Hai, hiển thị các môn học và thông tin chi tiết -->
-![Danh sách lịch học](./images/lich-hoc.png)
+Thay đổi lịch học theo ngày
 
-### Ảnh 4: Thay đổi lịch học theo ngày
+![Lịch học theo ngày](./images/lichhoctheongay_screenshot.png)
 
-<!-- Chèn ảnh 04: Chọn thứ Năm, danh sách môn học thay đổi tương ứng -->
-![Thay đổi lịch học](./images/thay-doi-ngay.png)
+Ngày không có lịch học
 
-### Ảnh 5: Ngày không có lịch học
-
-<!-- Chèn ảnh 05: Chọn Chủ Nhật và hiển thị thông báo không có lịch học -->
-![Thông báo không có lịch](./images/khong-co-lich.png)
+![Không có lịch](./images/khongcolich_screenshot.png)
 
 ## 6. Link ứng dụng Expo
 
