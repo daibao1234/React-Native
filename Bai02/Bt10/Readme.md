@@ -133,12 +133,8 @@ Giao diện được thiết kế linh hoạt, hỗ trợ hiển thị trên tr�
 ### 4.1. Liên kết ứng dụng Expo Snack
 
 - **Tên ứng dụng:** ShoppingApp.
-- **Link Expo Snack:** Dán liên kết ứng dụng tại đây.
+- **Link Expo Snack:** https://snack.expo.dev/@dai2121/shoppingapp
 
-### 4.2. Liên kết GitHub
-
-- **Repository:** https://github.com/daibao1234/React-Native
-- **Thư mục bài tập:** `Bai02/Bt10`.
 
 ---
 
