@@ -103,12 +103,7 @@ Hiển thị kết quả tổng kết sau khi hoàn thành bộ từ vựng.
 ### 4.1. Liên kết ứng dụng Expo Snack
 
 - **Tên ứng dụng:** FlashCardApp.
-- **Link Expo Snack:** Dán liên kết ứng dụng tại đây.
-
-### 4.2. Liên kết GitHub
-
-- **Repository:** Dán liên kết GitHub tại đây.
-- **Thư mục bài tập:** `Bai02/Bt09`.
+- **Link Expo Snack:** https://snack.expo.dev/@dai2121/flashcardapp
 
 ---
 
