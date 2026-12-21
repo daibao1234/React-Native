@@ -1,1 +1,121 @@
+# BÀI 9: ỨNG DỤNG FLASHCARD HỌC TỪ VỰNG
 
+## 1. Giới thiệu
+
+Xây dựng ứng dụng FlashCardApp sử dụng React Native và Expo, vận dụng Animated API để tạo trải nghiệm học từ vựng có tính tương tác.
+
+Ứng dụng cho phép người dùng lựa chọn bộ từ vựng, lật thẻ, ghi nhớ từ mới, theo dõi tiến độ và xem kết quả học tập.
+
+### Công nghệ sử dụng
+
+- **Giao diện:** React Native, Expo.
+- **Hiệu ứng:** Animated API.
+- **Quản lý trạng thái:** useState, useRef.
+- **Hiển thị danh sách:** FlatList.
+- **Bố cục:** Flexbox.
+
+### Các chức năng chính
+
+| Khu vực | Chức năng |
+|---|---|
+| Bộ từ vựng | Lựa chọn chủ đề học tập |
+| Flashcard | Hiển thị từ tiếng Anh và nghĩa tiếng Việt |
+| Hiệu ứng | Lật thẻ bằng Animated API |
+| Điều hướng | Tiếp theo và Quay lại |
+| Tiến độ | Hiển thị số thẻ đã học, ví dụ 3/10 |
+| Đánh dấu | Đã nhớ và Cần ôn tập |
+| Kết quả | Tổng kết khi hoàn thành bộ từ |
+
+### Component sử dụng
+
+DeckCard, Flashcard, ProgressBar, StudyControls, ResultSummary.
+
+---
+
+## 2. Hình ảnh chạy ứng dụng và kết quả thực hiện
+
+Ứng dụng được xây dựng và chạy thử trên Expo Snack.
+
+### 2.1. Màn hình chọn bộ từ vựng
+
+Hiển thị danh sách các bộ từ vựng để người dùng lựa chọn chủ đề học tập.
+
+**Hình 1: Màn hình chọn bộ từ vựng**
+
+![Màn hình chọn bộ từ vựng](images/deck.png)
+
+### 2.2. Giao diện Flashcard
+
+Hiển thị thẻ từ vựng gồm từ tiếng Anh và nghĩa tiếng Việt.
+
+**Hình 2: Giao diện Flashcard**
+
+![Giao diện Flashcard](images/flashcard.png)
+
+### 2.3. Hiệu ứng lật thẻ
+
+Nhấn vào thẻ để chuyển đổi giữa hai mặt bằng hiệu ứng động Animated API.
+
+**Hình 3: Hiệu ứng lật thẻ**
+
+![Hiệu ứng lật thẻ](images/flip.png)
+
+### 2.4. Tiến độ học tập và điều hướng
+
+Hiển thị tiến độ học tập, số lượng thẻ đã học và các nút Tiếp theo, Quay lại.
+
+**Hình 4: Tiến độ và điều hướng**
+
+![Tiến độ học tập](images/progress.png)
+
+### 2.5. Đánh dấu kết quả học tập
+
+Cho phép người dùng đánh dấu từ vựng đã nhớ hoặc cần ôn tập.
+
+**Hình 5: Đánh dấu kết quả học tập**
+
+![Đánh dấu kết quả](images/study_controls.png)
+
+### 2.6. Kết quả hoàn thành
+
+Hiển thị hiệu ứng hoàn thành và tổng kết kết quả sau khi học hết bộ từ vựng.
+
+**Hình 6: Kết quả hoàn thành**
+
+![Kết quả hoàn thành](images/result.png)
+
+---
+
+## 3. Kết quả thực hiện
+
+Ứng dụng đã đáp ứng các yêu cầu chính:
+
+- Lựa chọn bộ từ vựng để học.
+- Hiển thị Flashcard Anh – Việt.
+- Lật thẻ bằng hiệu ứng Animated API.
+- Chuyển thẻ tiếp theo và quay lại.
+- Theo dõi tiến độ học tập.
+- Đánh dấu Đã nhớ và Cần ôn tập.
+- Hiển thị kết quả khi hoàn thành bộ từ.
+
+---
+
+## 4. Liên kết ứng dụng và mã nguồn
+
+### 4.1. Liên kết ứng dụng Expo Snack
+
+- **Tên ứng dụng:** FlashCardApp.
+- **Link Expo Snack:** Dán liên kết ứng dụng tại đây.
+
+### 4.2. Liên kết GitHub
+
+- **Repository:** Dán liên kết GitHub tại đây.
+- **Thư mục bài tập:** `Bai02/Bt09`.
+
+---
+
+## 5. Kết luận
+
+Qua bài thực hành, đã xây dựng được ứng dụng FlashCardApp bằng React Native và Expo.
+
+Ứng dụng vận dụng Animated API để tạo hiệu ứng lật thẻ, kết hợp các chức năng điều hướng, theo dõi tiến độ và tổng kết kết quả học tập, đáp ứng các yêu cầu của bài thực hành.
