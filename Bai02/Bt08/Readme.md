@@ -107,15 +107,6 @@ Sử dụng Drawer Navigation để hiển thị các mục Giới thiệu, Cài
 
 ![Drawer Navigation](images/drawer.png)
 
-### 2.8. Giao diện trên điện thoại
-
-Kiểm tra khả năng hiển thị và điều chỉnh bố cục trên màn hình điện thoại.
-
-**Hình 8: Giao diện ứng dụng trên điện thoại**
-
-<!-- Chèn ảnh: images/mobile.png -->
-
-![Giao diện điện thoại](images/mobile.png)
 
 ---
 
