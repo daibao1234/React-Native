@@ -26,9 +26,7 @@ Xây dựng ứng dụng FlashCardApp bằng React Native và Expo, sử dụng 
 | Đánh dấu | Đã nhớ và Cần ôn tập |
 | Kết quả | Tổng kết khi hoàn thành bộ từ |
 
-### Component sử dụng
-
-DeckCard, Flashcard, ProgressBar, StudyControls, ResultSummary.
+Ứng dụng sử dụng các component DeckCard, Flashcard, ProgressBar, StudyControls và ResultSummary để tổ chức giao diện.
 
 ---
 
@@ -102,10 +100,10 @@ Hiển thị kết quả tổng kết sau khi hoàn thành bộ từ vựng.
 
 ## 4. Liên kết ứng dụng và mã nguồn
 
-### 4.1. Liên kết Expo Snack
+### 4.1. Liên kết ứng dụng Expo Snack
 
 - **Tên ứng dụng:** FlashCardApp.
-- **Link ứng dụng:** Dán liên kết Expo Snack tại đây.
+- **Link Expo Snack:** Dán liên kết ứng dụng tại đây.
 
 ### 4.2. Liên kết GitHub
 
