@@ -15,7 +15,6 @@ Giao diện được thiết kế theo phong cách bảng điều khiển theo d
 - Expo Clipboard
 - React Native AppState
 - React Native Alert
-- PanResponder
 - Ionicons
 
 ## 3. Các chức năng chính
@@ -60,22 +59,32 @@ Giao diện được thiết kế theo phong cách bảng điều khiển theo d
 
 ### Ảnh 07 – Sao chép và xóa lịch sử
 
-![Sao chép và xóa lịch sử](images/07-copy-delete.png)
+**Ảnh 07:** Sao chép thông tin hành trình.
 
-## 5. Cách chạy ứng dụng
+![Sao chép thông tin hành trình](images/07-copy-delete.png)
+
+**Ảnh 07.1:** Xác nhận xóa lịch sử hành trình.
+
+![Xác nhận xóa lịch sử](images/07.1-copy-delete.png)
+
+## 5. Link ứng dụng Expo
+
+- **Expo Snack:** [Mở ứng dụng GPSApp](DÁN_LINK_EXPO_SNACK_VÀO_ĐÂY)
+
+## 6. Cách chạy ứng dụng
 
 1. Mở dự án bằng Expo Snack hoặc môi trường Expo phù hợp.
-2. Cài đặt các thư viện cần thiết.
+2. Bổ sung các thư viện cần thiết nếu môi trường chưa có.
 3. Cấp quyền truy cập vị trí khi ứng dụng yêu cầu.
 4. Bật dịch vụ định vị trên thiết bị.
 5. Chạy ứng dụng và kiểm tra các chức năng GPSApp.
 
-## 6. Lưu trữ dữ liệu
+## 7. Lưu trữ dữ liệu
 
 Ứng dụng sử dụng AsyncStorage để lưu lịch sử hành trình và thông tin hành trình đang thực hiện.
 
 Dữ liệu được lưu cục bộ trên thiết bị, không cần máy chủ hoặc kết nối cơ sở dữ liệu bên ngoài.
 
-## 7. Kết luận
+## 8. Kết luận
 
 Qua bài thực hành, ứng dụng đã vận dụng các API của React Native và Expo để xây dựng chức năng lấy vị trí GPS, theo dõi hành trình, tính quãng đường, lưu trữ dữ liệu, sao chép thông tin và quản lý lịch sử hành trình.
