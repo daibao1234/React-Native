@@ -63,37 +63,37 @@
 
 Giao diện TEXTFORM với khu vực soạn thảo, Clipboard và thanh công cụ.
 
-![Giao diện chính](images/giao-dien-chinh.png)
+![Giao diện chính](./images/giao-dien-chinh.png)
 
 ### 4.2. Giao diện nhập văn bản
 
 Người dùng nhập nội dung vào khu vực Composer. Số ký tự được cập nhật tự động.
 
-![Giao diện nhập văn bản](images/nhap-van-ban.png)
+![Giao diện nhập văn bản](./images/nhap-van-ban.png)
 
 ### 4.3. Chức năng sao chép văn bản
 
 Nhấn Copy để sao chép nội dung vào Clipboard. Sau khi thực hiện, bàn phím được tự động ẩn và trạng thái được cập nhật.
 
-![Sao chép văn bản](images/sao-chep.png)
+![Sao chép văn bản](./images/sao-chep.png)
 
 ### 4.4. Chức năng dán văn bản
 
 Nhấn Paste để lấy nội dung từ Clipboard và hiển thị trong khu vực Clipboard.
 
-![Dán văn bản](images/dan-van-ban.png)
+![Dán văn bản](./images/dan-van-ban.png)
 
 ### 4.5. Kiểm tra trường hợp chưa nhập nội dung
 
 Khi nhấn Copy mà không nhập văn bản, ứng dụng hiển thị thông báo cảnh báo.
 
-![Kiểm tra nội dung trống](images/kiem-tra-trong.png)
+![Kiểm tra nội dung trống](./images/kiem-tra-trong.png)
 
 ### 4.6. Chức năng xóa nội dung
 
 Nhấn Clear để xóa nội dung trong Editor và khu vực Clipboard.
 
-![Xóa nội dung](images/xoa-van-ban.png)
+![Xóa nội dung](./images/xoa-van-ban.png)
 
 ## 5. Một số đoạn code quan trọng
 
@@ -168,7 +168,7 @@ const clearText = () => {
 
 ### 5.5. Đếm số ký tự
 
-```javascript
+```jsx
 <Text>{text.length}</Text>
 ```
 
@@ -194,7 +194,7 @@ Bai03/
 
 - **Tên bài nộp:** ClipboardApp
 - **Nền tảng:** Expo Snack
-- **Link ứng dụng:** 
+- **Link ứng dụng:** Dán link Expo Snack tại đây.
 
 ## 8. Kết luận
 
