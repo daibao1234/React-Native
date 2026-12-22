@@ -81,10 +81,6 @@ Sau khi hoàn thành, ứng dụng đáp ứng các yêu cầu:
 
 ## 7. Liên kết ứng dụng
 
-- **Expo Snack:** Dán liên kết ứng dụng tại đây.
-- **GitHub:** Dán liên kết thư mục `Bai03/Bt04` tại đây.
+- **Expo Snack:** https://snack.expo.dev/@dai2121/profileapp
 
 ---
-
-**Bài tập 4 – Ứng dụng hồ sơ cá nhân (ProfileApp)**  
-Môn học: Sử dụng các API (Application Programming Interface)
