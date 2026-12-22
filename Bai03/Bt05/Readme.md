@@ -111,17 +111,33 @@ return () => clearInterval(timer);
 
 ### 6.1. Giao diện tổng quan
 
+![Giao diện tổng quan DeviceStateApp](images/dashboard-tong-quan.png)
+
 ### 6.2. Trạng thái hoạt động của ứng dụng
+
+![Trạng thái Foreground của ứng dụng](images/trang-thai-ung-dung.png)
 
 ### 6.3. Trạng thái kết nối mạng
 
+![Trạng thái kết nối mạng](images/trang-thai-mang.png)
+
 ### 6.4. Trạng thái khi mất kết nối mạng
+
+![Trạng thái mất kết nối mạng](images/mang-mat-ket-noi.png)
 
 ### 6.5. Lịch sử chuyển đổi Foreground và Background
 
+![Lịch sử chuyển đổi Foreground và Background](images/su-kien-background-foreground.png)
+
 ### 6.6. Danh sách 5 sự kiện gần nhất
 
-## 7. Kết luận
+![Danh sách 5 sự kiện gần nhất](images/lich-su-nam-su-kien.png)
+
+## 7. Liên kết ứng dụng
+
+- **Expo Snack:** https://snack.expo.dev/@dai2121/devicestateapp
+
+## 8. Kết luận
 
 Ứng dụng DeviceStateApp đã triển khai các chức năng giám sát trạng thái hoạt động, kiểm tra kết nối mạng và ghi nhận lịch sử sự kiện theo yêu cầu bài thực hành. Thông qua việc sử dụng AppState, NetInfo và React Hooks, ứng dụng có khả năng cập nhật thông tin tự động, quản lý Listener và giải phóng tài nguyên khi Component bị unmount.
 
