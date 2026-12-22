@@ -12,7 +12,7 @@
 - JavaScript (ES6).
 - Expo Snack.
 - React Hooks (`useState`).
-- React Native Alert/Modal.
+- React Native Modal.
 - StyleSheet.
 - TouchableOpacity và TextInput.
 
@@ -55,27 +55,27 @@
 
 ### 4.1. Giao diện chính
 
-<!-- Chèn ảnh: images/giao-dien-chinh.png -->
+![Giao diện chính](images/giao-dien-chinh.png)
 
 ### 4.2. Giao diện nhập thông tin
 
-<!-- Chèn ảnh: images/nhap-thong-tin.png -->
+![Giao diện nhập thông tin](images/nhap-thong-tin.png)
 
 ### 4.3. Kết quả lưu thông tin thành công
 
-<!-- Chèn ảnh: images/luu-thong-tin.png -->
+![Kết quả lưu thông tin](images/luu-thong-tin.png)
 
 ### 4.4. Hộp thoại xác nhận xóa dữ liệu
 
-<!-- Chèn ảnh: images/xac-nhan-xoa.png -->
+![Hộp thoại xác nhận xóa](images/xac-nhan-xoa.png)
 
 ### 4.5. Hộp thoại xác nhận thoát ứng dụng
 
-<!-- Chèn ảnh: images/xac-nhan-thoat.png -->
+![Hộp thoại xác nhận thoát](images/xac-nhan-thoat.png)
 
 ### 4.6. Kết quả sau khi xóa dữ liệu
 
-<!-- Chèn ảnh: images/ket-qua-xoa.png -->
+![Kết quả sau khi xóa dữ liệu](images/ket-qua-xoa.png)
 
 ## 5. Cấu trúc thư mục
 
@@ -97,11 +97,11 @@ Bt01/
 ## 6. Link ứng dụng
 
 - **Nền tảng:** Expo Snack
-- **Tên ứng dụng:** Ứng dụng Xác Nhận Thao Tác – AlertApp
-- **Link chạy ứng dụng:** [Dán link Expo Snack tại đây]
+- **Tên ứng dụng:** AlertApp
+- **Link chạy ứng dụng:** https://snack.expo.dev/@dai2121/allertapp
 
 ## 7. Kết luận
 
-Thông qua bài thực hành, em đã vận dụng React Native để xây dựng ứng dụng có giao diện tương tác và xử lý các thao tác cơ bản.
+vận dụng thành công React Native để xây dựng ứng dụng có giao diện tương tác và xử lý các thao tác cơ bản.
 
 Ứng dụng đáp ứng các yêu cầu về nhập thông tin, lưu dữ liệu, xóa dữ liệu, xác nhận thao tác và hiển thị kết quả. Qua đó giúp củng cố kiến thức về React Hooks, quản lý trạng thái và xây dựng giao diện trong React Native.
