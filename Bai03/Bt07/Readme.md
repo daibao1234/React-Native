@@ -69,7 +69,7 @@ Giao diện được thiết kế theo phong cách bảng điều khiển theo d
 
 ## 5. Link ứng dụng Expo
 
-- **Expo Snack:** [Mở ứng dụng GPSApp](DÁN_LINK_EXPO_SNACK_VÀO_ĐÂY)
+- **Expo Snack:** https://snack.expo.dev/@dai2121/gpsapp
 
 ## 6. Cách chạy ứng dụng
 
