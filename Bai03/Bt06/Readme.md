@@ -88,8 +88,7 @@ Minh họa chức năng tự động lưu nội dung đang soạn khi chuyển �
 
 ## 6. Link ứng dụng
 
-- **Link ứng dụng Expo:** [Dán link Expo Snack tại đây]
-- **Link GitHub:** [Dán link repository Bt06 tại đây]
+- **Link ứng dụng Expo:** https://snack.expo.dev/@dai2121/offlinenoteapp
 
 ## 7. Cấu trúc thư mục
 
