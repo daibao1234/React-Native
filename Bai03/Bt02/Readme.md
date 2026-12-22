@@ -194,7 +194,7 @@ Bai03/
 
 - **Tên bài nộp:** ClipboardApp
 - **Nền tảng:** Expo Snack
-- **Link ứng dụng:** Dán link Expo Snack tại đây.
+- **Link ứng dụng:** https://snack.expo.dev/@dai2121/clipboardapp
 
 ## 8. Kết luận
 
