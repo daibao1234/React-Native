@@ -91,19 +91,6 @@ Sau khi mở lại ứng dụng:
 
 ![Sau khi mở lại](images/08-persistence.png)
 
-## 7. Kiểm thử
-| STT | Nội dung kiểm thử | Kết quả |
-|---|---|---|
-| 1 | Chỉnh sửa họ tên | Chưa kiểm thử |
-| 2 | Chỉnh sửa email | Chưa kiểm thử |
-| 3 | Thay đổi ngôn ngữ | Chưa kiểm thử |
-| 4 | Thay đổi cỡ chữ | Chưa kiểm thử |
-| 5 | Chuyển Light/Dark Mode | Chưa kiểm thử |
-| 6 | Bật/tắt thông báo | Chưa kiểm thử |
-| 7 | Lưu AsyncStorage | Chưa kiểm thử |
-| 8 | Khôi phục dữ liệu | Chưa kiểm thử |
-| 9 | Reset Settings | Chưa kiểm thử |
-| 10 | Đóng và mở lại ứng dụng | Chưa kiểm thử |
 
-## 8. Kết luận
+## 7. Kết luận
 Bài tập đã xây dựng ứng dụng cài đặt cá nhân với các chức năng quản lý hồ sơ, giao diện sáng/tối, ngôn ngữ, cỡ chữ, thông báo và khôi phục mặc định. Qua bài này, em thực hành quản lý state trong React Native, lưu dữ liệu bằng AsyncStorage và thiết kế giao diện co giãn theo kích thước màn hình.
