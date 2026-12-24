@@ -1,12 +1,12 @@
 # SettingsApp – My Settings
 
-# Bài tập 1: Ứng dụng cài đặt cá nhân
+**Bài tập 1: Ứng dụng cài đặt cá nhân**
 
 ## 1. Giới thiệu
 SettingsApp là ứng dụng quản lý cài đặt cá nhân viết bằng React Native và Expo. Người dùng có thể chỉnh hồ sơ, giao diện, ngôn ngữ, cỡ chữ và thông báo. Cấu hình được lưu trên thiết bị và khôi phục khi mở lại.
 
 ## 2. Link bài làm
-- **Link Expo (Snack):** `DÁN LINK EXPO VÀO ĐÂY`
+- **Link Expo (Snack):** DÁN LINK EXPO VÀO ĐÂY
 
 ## 3. Chức năng đã thực hiện
 | Chức năng | Mô tả |
@@ -50,42 +50,46 @@ npx expo start
 ### Ảnh 1: Light Mode
 Màn hình cài đặt chính ở chế độ sáng.
 
-![Light Mode](docs/screenshots/01-settings-light.png)
+![Light Mode](images/01-settings-light.png)
 
 ### Ảnh 2: Dark Mode
 Toàn bộ giao diện chuyển sang tối.
 
-![Dark Mode](docs/screenshots/02-settings-dark.png)
+![Dark Mode](images/02-settings-dark.png)
 
 ### Ảnh 3: Chỉnh sửa hồ sơ
 Form sửa họ tên và email.
 
-![Chỉnh sửa hồ sơ](docs/screenshots/03-profile-edit.png)
+![Chỉnh sửa hồ sơ](images/03-profile-edit.png)
 
 ### Ảnh 4: Ngôn ngữ và cỡ chữ
-Giao diện với English và cỡ chữ Lớn.
+Khu vực chọn ngôn ngữ và cỡ chữ.
 
-![Ngôn ngữ và cỡ chữ](docs/screenshots/04-language-fontsize.png)
+![Ngôn ngữ và cỡ chữ](images/04-language-fontsize.png)
 
 ### Ảnh 5: Thông báo
 Các Switch thông báo.
 
-![Thông báo](docs/screenshots/05-notifications.png)
+![Thông báo](images/05-notifications.png)
 
 ### Ảnh 6: Xác nhận Reset
 Hộp thoại xác nhận khôi phục mặc định.
 
-![Xác nhận Reset](docs/screenshots/06-reset-confirmation.png)
+![Xác nhận Reset](images/06-reset-confirmation.png)
 
 ### Ảnh 7: Sau khi Reset
 Cấu hình đã trở về mặc định.
 
-![Sau Reset](docs/screenshots/07-reset-success.png)
+![Sau Reset](images/07-reset-success.png)
 
 ### Ảnh 8: Dữ liệu được giữ lại
-Cấu hình còn nguyên sau khi đóng và mở lại ứng dụng.
+Trước khi đóng ứng dụng:
 
-![Lưu dữ liệu](docs/screenshots/08-persistence.png)
+![Trước khi đóng](images/08-persistence-before.png)
+
+Sau khi mở lại ứng dụng:
+
+![Sau khi mở lại](images/08-persistence.png)
 
 ## 7. Kiểm thử
 | STT | Nội dung kiểm thử | Kết quả |
