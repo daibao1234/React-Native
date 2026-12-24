@@ -1,6 +1,6 @@
 # SettingsApp – My Settings
 
-**Bài tập 1: Ứng dụng cài đặt cá nhân**
+#**Bài tập 1: Ứng dụng cài đặt cá nhân**
 
 ## 1. Giới thiệu
 SettingsApp là ứng dụng quản lý cài đặt cá nhân viết bằng React Native và Expo. Người dùng có thể chỉnh hồ sơ, giao diện, ngôn ngữ, cỡ chữ và thông báo. Cấu hình được lưu trên thiết bị và khôi phục khi mở lại.
